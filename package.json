@@ -1,0 +1,7 @@
+{
+  "name": "shoebox-skatepark",
+  "description": "The tiniest place to land your biggest tricks.",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module"
+}
