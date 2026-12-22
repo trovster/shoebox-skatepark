@@ -1,7 +1,27 @@
 {
   "name": "shoebox-skatepark",
-  "description": "The tiniest place to land your biggest tricks.",
+  "version": "0.1.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module"
+  "type": "module",
+  "description": "The tiniest place to land your biggest tricks.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "startup": "python3 scripts/startup-images.py > /dev/null"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
 }

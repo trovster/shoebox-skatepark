@@ -25,3 +25,7 @@ IDEAS.md
 concepts/
 .agents/
 skills-lock.json
+
+# Generated: iOS launch images (npm run startup), raw renders
+public/assets/startup/
+art/raw/
