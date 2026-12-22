@@ -11,6 +11,8 @@
 *, ::before, ::after { box-sizing: border-box; }
 html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 #app { position: fixed; inset: 0; overflow: hidden; }
+/* iOS home-screen app: page content the height of the screen (see main.ts) */
+.standalone #app { position: absolute; height: var(--app-h, 100%); }
 #park { display: block; position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; outline: none; }
 [hidden] { display: none !important; }
 h1, h2, p, ul, dl, dd, fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
