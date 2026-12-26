@@ -1,4 +1,4 @@
-![Shoebox Skatepark — The tiniest place to land your biggest tricks.](public/assets/img/og-image.jpg)
+![Shoebox Skatepark: The tiniest place to land your biggest tricks.](public/assets/img/og-image.jpg)
 
 # Shoebox Skatepark
 
