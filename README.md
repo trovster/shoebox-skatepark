@@ -4,9 +4,11 @@
 
 > **The tiniest place to land your biggest tricks.**
 
-A world of ramps and rails that fits under your bed. Skate three shoeboxes, or build your own box tile by tile and share it with a link.
+[![Play Shoebox Skatepark](play-the-game.svg)](https://shoebox-skatepark.games.trovster.com)
+<br>
+[Find out more](https://games.trovster.com/shoebox-skatepark/)
 
-**[Play it in your browser](https://shoebox-skatepark.games.trovster.com/)**
+A world of ramps and rails that fits under your bed. Skate three shoeboxes, or build your own box tile by tile and share it with a link.
 
 ## How to play
 
